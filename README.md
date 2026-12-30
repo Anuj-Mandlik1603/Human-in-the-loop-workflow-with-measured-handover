@@ -1,5 +1,3 @@
-# Human-in-the-loop-workflow-with-measured-handover
-
 # Human-in-the-Loop Complaint Desk
 
 AI classifies financial complaints and drafts replies. A human approves, edits or rejects them. We measure the performance of the **whole system**, not only the model.
